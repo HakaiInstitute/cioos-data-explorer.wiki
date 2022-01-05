@@ -1,7 +1,8 @@
 These are the requirements for getting a dataset into CEDA: 
  - ERDDAP version >= 1.80
  - Tabledap only, grids are not supported
- - Datasets must contain at least one supported [Essential Ocean Variables](Essential Ocean Variables (EOVs))
+ - Datasets must contain at least one supported [Essential Ocean Variables](wiki/Essential-Ocean-Variables)
+
  - Datasets must have variables - `time`, `latitude`, `longitude`. If `depth` isn't available, the depth defaults to 0
  - For datasets that have two lat/longs use `preciseLat`/`preciseLon`. See https://coastwatch.pfeg.noaa.gov/erddap/download/setupDatasetsXml.html#cdmTimeSeries
  - `cdm_data_type` must be one of `TimeSeries`, `TimeSeriesProfile`, `Profile`, `Point`. Can't be a `Trajectory`/`TrajectoryProfile`/`Other`
