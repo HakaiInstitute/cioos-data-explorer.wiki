@@ -1,4 +1,4 @@
-# Getting started
+# CIOOS Data Explorer
  - [Home](Home)
- - [Requirements for Data explorer datasets](Requirements-for-Data-explorer-datasets)
+ - [ERDDAP Requirements for Data explorer datasets](ERDDAP-Requirements-for-Data-explorer-datasets)
  - [Ocean Variables](Ocean-Variables)
