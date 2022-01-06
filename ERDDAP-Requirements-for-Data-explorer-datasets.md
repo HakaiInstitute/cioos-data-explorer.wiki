@@ -1,4 +1,4 @@
-These are the requirements for getting a dataset into CEDA: 
+These are the requirements for getting an ERDDAP dataset into CEDA: 
  - ERDDAP version >= 1.80
  - Tabledap only, grids are not supported
  - Datasets must contain at least one of the supported [Ocean Variables](Ocean-Variables)
@@ -9,5 +9,3 @@ These are the requirements for getting a dataset into CEDA:
       - If you aren't sure which cdm_data_type to use, see:
            - https://coastwatch.pfeg.noaa.gov/erddap/download/setupDatasetsXml.html#EDDTableCdmTypes 
            - https://cfconventions.org/Data/cf-conventions/cf-conventions-1.9/cf-conventions.html#discrete-sampling-geometries
-
-<s> - a CKAN record, which provides things like title, organization, and eovs</s>
