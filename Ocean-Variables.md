@@ -1,4 +1,4 @@
-The following are EOVs that are supported by the data explorer. Each EOV encompasses a group of CF names.
+The following are [CF standard names](https://cfconventions.org/Data/cf-standard-names/78/build/cf-standard-name-table.html) that are supported by the data explorer. Each supported CF name is grouped into an "Ocean Varaible" to simplify searching for data. Read more about the `standard_name` attribute in ERDDAP [here](https://coastwatch.pfeg.noaa.gov/erddap/download/setupDatasetsXml.html#standard_name).
 
 ## carbon
  - mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
