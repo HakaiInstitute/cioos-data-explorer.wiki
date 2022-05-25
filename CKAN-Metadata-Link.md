@@ -1,0 +1,1 @@
+CDE will harvest dataset metadata from [cioos.ca CKAN](https://catalogue.cioos.ca/). To do this, it looks at each dataset with a link to a resource with `/erddap` in the URL. If CDE finds a dataset with an ERDDAP link in CKAN, it will take the dataset's title in french and english, as well as the organization names from CKAN instead of from ERDDAP.
