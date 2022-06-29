@@ -1,64 +1,266 @@
 The following are [CF standard names](https://cfconventions.org/Data/cf-standard-names/78/build/cf-standard-name-table.html) that are supported by the data explorer. Each supported CF name is grouped into an "Ocean Varaible" to simplify searching for data. Read more about the `standard_name` attribute in ERDDAP [here](https://coastwatch.pfeg.noaa.gov/erddap/download/setupDatasetsXml.html#standard_name).
 
-## carbon
- - mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
- - mole_concentration_of_dissolved_organic_carbon_in_sea_water
- - ocean_mass_content_of_dissolved_inorganic_carbon
- - ocean_mass_content_of_dissolved_organic_carbon
- - partial_pressure_of_carbon_dioxide_in_sea_water
- - sea_water_ph_reported_on_total_scale
+##  currents
+ -  sea_water_speed
+ -  sea_water_velocity_to_direction_at_sea_floor
+ -  northward_sea_water_velocity
+ -  surface_northward_sea_water_velocity
+ -  eastward_sea_water_velocity_at_sea_floor
+ -  northward_sea_water_velocity_at_sea_floor
+ -  northward_sea_water_velocity_assuming_no_tide
+ -  northward_sea_water_velocity_due_to_tides
+ -  sea_water_speed_due_to_tides
+ -  eastward_sea_water_velocity_due_to_tides
+ -  sea_water_velocity_from_direction
+ -  sea_water_velocity_to_direction_due_to_tides
+ -  sea_water_x_velocity
+ -  upward_sea_water_velocity
+ -  eastward_sea_water_velocity
+ -  eastward_sea_water_velocity_assuming_no_tide
+ -  sea_water_speed_at_sea_floor
+ -  sea_water_velocity_to_direction
+ -  surface_eastward_sea_water_velocity
+ -  sea_water_y_velocity
 
-## currents
- - eastward_sea_water_velocity
- - eastward_sea_water_velocity_assuming_no_tide
- - eastward_sea_water_velocity_at_sea_floor
- - eastward_sea_water_velocity_due_to_tides
- - northward_sea_water_velocity
- - northward_sea_water_velocity_assuming_no_tide
- - northward_sea_water_velocity_at_sea_floor
- - northward_sea_water_velocity_due_to_tides
- - sea_water_speed
- - sea_water_speed_at_sea_floor
- - sea_water_speed_due_to_tides
- - sea_water_velocity_from_direction
- - sea_water_velocity_to_direction
- - sea_water_velocity_to_direction_at_sea_floor
- - sea_water_velocity_to_direction_due_to_tides
- - surface_eastward_sea_water_velocity
- - surface_northward_sea_water_velocity
- - upward_sea_water_velocity
+##  dissolvedOrganicCarbon
+ -  ocean_mass_content_of_dissolved_organic_carbon
+ -  mole_concentration_of_dissolved_organic_carbon_in_sea_water
 
-## nutrients
- - mass_concentration_of_phosphate_in_sea_water
- - mass_concentration_of_silicate_in_sea_water
- - mole_concentration_of_nitrate_and_nitrite_in_sea_water
- - mole_concentration_of_nitrate_in_sea_water
- - mole_concentration_of_phosphate_in_sea_water
- - mole_concentration_of_silicate_in_sea_water
- - moles_of_nitrate_and_nitrite_per_unit_mass_in_sea_water
- - moles_of_nitrate_per_unit_mass_in_sea_water
- - moles_of_phosphate_per_unit_mass_in_sea_water
- - moles_of_silicate_per_unit_mass_in_sea_water
+##  inorganicCarbon
+ -  fugacity_of_carbon_dioxide_in_sea_water
+ -  surface_partial_pressure_of_carbon_dioxide_in_sea_water
+ -  surface_partial_pressure_of_carbon_dioxide_in_air
+ -  ocean_mass_content_of_dissolved_inorganic_carbon
+ -  partial_pressure_of_carbon_dioxide_in_sea_water
+ -  dry_atmosphere_mole_fraction_of_carbon_dioxide
+ -  mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
+ -  sea_water_ph_reported_on_total_scale
 
-## salinity
- - sea_surface_salinity
- - sea_water_density
- - sea_water_electrical_conductivity
- - sea_water_potential_density
- - sea_water_practical_salinity
- - sea_water_salinity
- - sea_water_sigma_t
+##  nutrients
+ -  moles_of_nitrate_per_unit_mass_in_sea_water
+ -  mole_concentration_of_silicate_in_sea_water
+ -  moles_of_silicate_per_unit_mass_in_sea_water
+ -  mole_concentration_of_phosphate_in_sea_water
+ -  moles_of_phosphate_per_unit_mass_in_sea_water
+ -  mass_concentration_of_phosphate_in_sea_water
+ -  mole_concentration_of_nitrite_in_sea_water
+ -  mole_concentration_of_dissolved_inorganic_nitrogen_in_sea_water
+ -  moles_of_nitrate_and_nitrite_per_unit_mass_in_sea_water
+ -  mole_concentration_of_nitrate_and_nitrite_in_sea_water
+ -  mole_concentration_of_nitrate_in_sea_water
+ -  mass_concentration_of_silicate_in_sea_water
 
-## temperature
- - sea_surface_skin_temperature
- - sea_surface_subskin_temperature
- - sea_surface_temperature
- - sea_water_density
- - sea_water_electrical_conductivity
- - sea_water_potential_density
- - sea_water_potential_temperature
- - sea_water_potential_temperature_at_sea_floor
- - sea_water_sigma_t
- - sea_water_temperature
- - sea_water_temperature_anomaly
- - sea_water_temperature_at_sea_floor
+##  oceanColour
+ -  concentration_of_chlorophyll
+ -  chlorophyll_concentration_in_sea_water
+ -  mass_fraction_of_chlorophyll_a_in_sea_water
+ -  mass_concentration_of_picophytoplankton_expressed_as_chlorophyll_in_sea_water
+ -  downwelling_photosynthetic_photon_spherical_irradiance_in_sea_water
+ -  mass_concentration_of_diatoms_expressed_as_chlorophyll_in_sea_water
+ -  mass_concentration_of_microphytoplankton_expressed_as_chlorophyll_in_sea_water
+ -  surface_downwelling_photosynthetic_photon_flux_in_air
+ -  surface_downwelling_shortwave_flux_in_air
+ -  surface_downwelling_photosynthetic_photon_flux_in_sea_water
+ -  concentration_of_chlorophyll_in_sea_water
+ -  mass_concentration_of_phytoplankton_expressed_as_chlorophyll_in_sea_water
+ -  concentration_of_colored_dissolved_organic_matter_in_sea_water_expressed_as_equivalent_mass_fraction_of_quinine_sulfate_dihydrate
+ -  mass_concentration_of_miscellaneous_phytoplankton_expressed_as_chlorophyll_in_sea_water
+ -  mass_concentration_of_chlorophyll_a_in_sea_water
+ -  mass_concentration_of_nanophytoplankton_expressed_as_chlorophyll_in_sea_water
+ -  mass_concentration_of_chlorophyll_in_sea_water
+
+##  oceanSound
+ -  sound_frequency
+ -  sound_pressure_level_in_water
+ -  sound_intensity_in_water
+ -  sound_pressure_in_water
+ -  speed_of_sound_in_sea_water
+
+##  oceanSurfaceHeatFlux
+ -  heat_flux_into_sea_water_due_to_snow_thermodynamics
+ -  downward_heat_flux_in_floating_ice
+ -  y_heat_flux_in_sea_water_due_to_advection
+ -  temperature_flux_due_to_evaporation_expressed_as_heat_flux_out_of_sea_water
+ -  heat_flux_into_sea_water_due_to_sea_ice_thermodynamics
+ -  integral_of_surface_downward_latent_heat_flux_wrt_time
+ -  heat_flux_into_sea_water_due_to_newtonian_relaxation
+ -  integral_of_surface_downward_sensible_heat_flux_wrt_time
+ -  upward_heat_flux_in_air
+ -  downward_heat_flux_at_ground_level_in_snow
+ -  surface_upward_latent_heat_flux
+ -  surface_upward_sensible_heat_flux
+ -  temperature_flux_due_to_runoff_expressed_as_heat_flux_into_sea_water
+ -  upward_latent_heat_flux_in_air
+ -  northward_heat_flux_in_air_due_to_eddy_advection
+ -  surface_downward_heat_flux_in_sea_water
+ -  heat_flux_into_sea_water_due_to_iceberg_thermodynamics
+ -  surface_upward_heat_flux_due_to_anthropogenic_energy_consumption
+ -  upward_sea_ice_basal_heat_flux
+ -  downward_heat_flux_in_sea_ice
+ -  surface_snow_melt_heat_flux
+ -  surface_downward_heat_flux_in_air
+ -  upward_heat_flux_in_sea_water_due_to_convection
+ -  x_heat_flux_in_sea_water_due_to_advection
+ -  integral_wrt_time_of_surface_downward_sensible_heat_flux
+ -  upward_geothermal_heat_flux_at_ground_level_in_land_ice
+ -  surface_upward_heat_flux_in_air
+ -  surface_snow_and_ice_melt_heat_flux
+ -  downward_heat_flux_at_ground_level_in_soil
+ -  heat_flux_into_sea_water_due_to_freezing_of_frazil_ice
+ -  surface_downward_latent_heat_flux
+ -  downward_heat_flux_in_air
+ -  surface_snow_sublimation_heat_flux
+ -  temperature_flux_due_to_rainfall_expressed_as_heat_flux_into_sea_water
+ -  basal_downward_heat_flux_in_sea_ice
+ -  integral_wrt_time_of_surface_downward_latent_heat_flux
+ -  surface_downward_heat_flux_in_sea_ice
+ -  upward_geothermal_heat_flux_at_sea_floor
+ -  upward_heat_flux_at_ground_level_in_snow
+ -  surface_downward_heat_flux_in_snow
+ -  surface_downward_sensible_heat_flux
+ -  surface_upward_latent_heat_flux_due_to_sublimation
+ -  surface_snow_melt_and_sublimation_heat_flux
+ -  upward_heat_flux_at_ground_level_in_soil
+ -  heat_flux_correction
+ -  magnitude_of_heat_flux_in_sea_water_due_to_advection
+ -  downward_heat_flux_in_soil
+
+##  oceanSurfaceStress
+ -  downward_eastward_stress_at_sea_ice_base
+ -  sea_ice_y_internal_stress
+ -  surface_downward_northward_stress_due_to_boundary_layer_mixing
+ -  surface_downward_eastward_stress_due_to_ocean_viscous_dissipation
+ -  downward_y_stress_at_sea_ice_base
+ -  downward_northward_stress_at_sea_ice_base
+ -  upward_eastward_stress_at_sea_ice_base
+ -  maximum_over_coordinate_rotation_of_sea_ice_horizontal_shear_stress
+ -  upward_x_stress_at_sea_ice_base
+ -  downward_x_stress_at_sea_ice_base
+ -  surface_downward_northward_stress_due_to_sea_surface_waves
+ -  surface_upward_eastward_stress_due_to_sea_surface_waves
+ -  downward_x_stress_at_sea_water_surface
+ -  surface_downward_northward_stress_due_to_ocean_viscous_dissipation
+ -  sea_ice_average_normal_horizontal_stress
+ -  sea_surface_wave_yy_radiation_stress
+ -  downward_x_stress_correction_at_sea_water_surface
+ -  downward_y_stress_at_sea_water_surface
+ -  upward_northward_stress_at_sea_ice_base
+ -  integral_of_surface_downward_northward_stress_wrt_time
+ -  surface_downward_y_stress_correction
+ -  sea_surface_wave_xy_radiation_stress
+ -  sea_surface_wave_from_direction
+ -  integral_wrt_time_of_surface_downward_northward_stress
+ -  sea_surface_downward_eastward_stress_due_to_dissipation_of_sea_surface_waves
+ -  downward_y_stress_correction_at_sea_water_surface
+ -  sea_ice_x_internal_stress
+ -  surface_downward_x_stress
+ -  integral_of_surface_downward_eastward_stress_wrt_time
+ -  magnitude_of_surface_downward_stress
+ -  sea_surface_downward_northward_stress_due_to_dissipation_of_sea_surface_waves
+ -  atmosphere_northward_stress_due_to_gravity_wave_drag
+ -  surface_downward_eastward_stress_due_to_boundary_layer_mixing
+ -  sea_surface_wave_directional_spread
+ -  sea_surface_wave_maximum_period
+ -  surface_downward_y_stress
+ -  sea_surface_wave_xx_radiation_stress
+ -  surface_downward_eastward_stress_due_to_sea_surface_waves
+ -  integral_wrt_time_of_surface_downward_eastward_stress
+ -  surface_downward_northward_stress
+ -  surface_downward_eastward_stress
+ -  surface_upward_northward_stress_due_to_sea_surface_waves
+ -  atmosphere_eastward_stress_due_to_gravity_wave_drag
+ -  upward_y_stress_at_sea_ice_base
+ -  to_direction_of_surface_downward_stress
+ -  surface_downward_x_stress_correction
+
+##  oxygen
+ -  mass_concentration_of_oxygen_in_sea_water
+ -  fractional_saturation_of_oxygen_in_sea_water
+ -  mole_concentration_of_dissolved_molecular_oxygen_in_sea_water
+ -  moles_of_oxygen_per_unit_mass_in_sea_water
+ -  volume_fraction_of_oxygen_in_sea_water
+
+##  particulateMatter
+ -  sea_water_turbidity
+
+##  phytoplanktonBiomassAndDiversity
+ -  concentration_of_chlorophyll
+ -  chlorophyll_concentration_in_sea_water
+ -  mass_fraction_of_chlorophyll_a_in_sea_water
+ -  mass_concentration_of_picophytoplankton_expressed_as_chlorophyll_in_sea_water
+ -  mass_concentration_of_diatoms_expressed_as_chlorophyll_in_sea_water
+ -  mass_concentration_of_microphytoplankton_expressed_as_chlorophyll_in_sea_water
+ -  concentration_of_chlorophyll_in_sea_water
+ -  mass_concentration_of_phytoplankton_expressed_as_chlorophyll_in_sea_water
+ -  mass_concentration_of_miscellaneous_phytoplankton_expressed_as_chlorophyll_in_sea_water
+ -  mass_concentration_of_nanophytoplankton_expressed_as_chlorophyll_in_sea_water
+ -  mass_concentration_of_chlorophyll_a_in_sea_water
+ -  mass_concentration_of_chlorophyll_in_sea_water
+
+##  salinity
+ -  sea_water_potential_density
+ -  sea_water_practical_salinity
+ -  sea_water_sigma_t
+ -  sea_surface_salinity
+ -  sea_water_salinity
+ -  sea_water_density
+ -  sea_water_electrical_conductivity
+
+##  seaIce
+ -  sea_ice_draft
+ -  sea_ice_thickness
+
+##  seaState
+ -  sea_surface_wave_mean_height
+ -  sea_surface_wave_from_direction_at_variance_spectral_density_maximum
+ -  sea_surface_wave_to_direction
+ -  sea_surface_wave_period_at_variance_spectral_density_maximum
+ -  sea_surface_swell_wave_period
+ -  sea_surface_wave_significant_period
+ -  sea_surface_wave_maximum_crest_height
+ -  sea_surface_wave_directional_spread_at_variance_spectral_density_maximum
+ -  sea_surface_wave_maximum_height
+ -  sea_surface_wave_mean_period_of_highest_tenth
+ -  sea_surface_wave_period_of_highest_wave
+ -  sea_surface_wave_significant_height
+ -  sea_surface_wave_mean_height_of_highest_tenth
+ -  sea_surface_wave_mean_period_from_variance_spectral_density_inverse_frequency_moment
+ -  sea_surface_wave_mean_period
+
+##  seaSurfaceHeight
+ -  sea_water_pressure_at_sea_floor
+ -  sea_surface_height_above_mean_sea_level
+ -  sea_surface_height_above_geoid
+ -  sea_floor_depth_below_geoid
+ -  sea_floor_depth_below_sea_surface
+ -  sea_floor_depth_below_geopotential_datum
+ -  sea_floor_depth_below_reference_ellipsoid
+ -  sea_surface_height_above_geopotential_datum
+ -  sea_floor_depth
+ -  sea_surface_height
+ -  sea_surface_height_above_reference_ellipsoid
+
+##  temperature
+ -  sea_water_sigma_theta
+ -  sea_water_potential_density
+ -  sea_surface_temperature
+ -  sea_water_temperature_at_sea_floor
+ -  sea_water_temperature_anomaly
+ -  sea_surface_subskin_temperature
+ -  sea_surface_skin_temperature
+ -  sea_water_potential_temperature_at_sea_floor
+ -  sea_water_sigma_t
+ -  sea_water_potential_temperature
+ -  sea_water_temperature
+ -  sea_water_density
+ -  sea_water_electrical_conductivity
+
+##  zooplanktonBiomassAndDiversity
+ -  mole_concentration_of_miscellaneous_zooplankton_expressed_as_carbon_in_sea_water
+ -  mole_concentration_of_microzooplankton_expressed_as_carbon_in_sea_water
+ -  mass_concentration_of_zooplankton_expressed_as_carbon_in_sea_water
+ -  mole_concentration_of_zooplankton_expressed_as_nitrogen_in_sea_water
+ -  mole_concentration_of_mesozooplankton_expressed_as_nitrogen_in_sea_water
+ -  mole_concentration_of_zooplankton_expressed_as_carbon_in_sea_water
+ -  mole_concentration_of_microzooplankton_expressed_as_nitrogen_in_sea_water
+ -  mole_concentration_of_mesozooplankton_expressed_as_carbon_in_sea_water
