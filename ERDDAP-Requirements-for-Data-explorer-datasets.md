@@ -9,3 +9,8 @@ These are the requirements for getting an ERDDAP dataset into CEDA:
       - If you aren't sure which cdm_data_type to use, see:
            - https://coastwatch.pfeg.noaa.gov/erddap/download/setupDatasetsXml.html#EDDTableCdmTypes 
            - https://cfconventions.org/Data/cf-conventions/cf-conventions-1.9/cf-conventions.html#discrete-sampling-geometries
+ - `platform` is strongly recommended in either [SeaVoX Platform Categories](http://vocab.nerc.ac.uk/collection/L06/current/) or [IOOS Platform Vocabulary](https://mmisw.org/ont/ioos/platform) formats. See [this example in ERDDAP](https://catalogue.hakai.org/erddap/info/HakaiQuadraWeather5min/index.html):
+```
+     platform: land/onshore structure
+     platform_vocabulary: https://vocab.nerc.ac.uk/collection/L06/current/
+```
