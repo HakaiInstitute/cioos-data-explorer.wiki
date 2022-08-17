@@ -14,3 +14,4 @@ These are the requirements for getting an ERDDAP dataset into CEDA:
      platform: land/onshore structure
      platform_vocabulary: https://vocab.nerc.ac.uk/collection/L06/current/
 ```
+ - `cde_ingest` is an optional flag to CDE not to harvest a dataset. Set `cde_ingest` to false to disable harvesting.
